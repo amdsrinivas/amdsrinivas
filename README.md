@@ -20,16 +20,6 @@ I'm a seasoned software engineer with a diverse background in building robust ba
 
 <br/>  
 
-
-## Rapidfire  
-- 🔭 I’m currently working on a prototype for community driven people discovery app -- Currently stealth. More details soon.  
-  
-
-- 🌱 I’m currently learning ScyllaDB, Docker and Kubernetes  
-  
-
-- ⚡ Fun fact: I like to write fiction in my free time. Currently writing a crime drama.  
-
 <div align="center">
 <img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
 </div>  
